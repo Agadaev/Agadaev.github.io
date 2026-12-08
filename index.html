@@ -25,29 +25,29 @@
 
 <div style="font-family:'Inter',sans-serif; background:oklch(0.16 0.02 265); color:oklch(0.96 0.01 90); min-height:100vh;">
 
-  <div style="position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; padding:20px 60px; background:oklch(0.16 0.02 265 / 0.9); backdrop-filter:blur(12px); border-bottom:1px solid oklch(0.3 0.02 265);">
+  <div style="position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; padding:20px clamp(16px,5vw,60px); background:oklch(0.16 0.02 265 / 0.9); backdrop-filter:blur(12px); border-bottom:1px solid oklch(0.3 0.02 265);">
     <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
       <img src="assets/logo.png" alt="Pluto's Games logo" style="width:44px; height:44px; border-radius:50%; display:block;">
       <span style="font-family:'Space Grotesk',sans-serif; font-size:18px; font-weight:700; color:oklch(0.96 0.01 90); letter-spacing:0.01em;">PLUTO'S <span style="color:oklch(0.72 0.17 300);">GAMES</span></span>
     </a>
-    <nav style="display:flex; gap:40px; align-items:center;">
+    <nav style="display:flex; gap:clamp(8px,3.2vw,40px); align-items:center;">
       <a href="index.html" style="font-size:15px; font-weight:600; color:oklch(0.72 0.17 300); text-decoration:none;">Home</a>
       <a href="games.html" style="font-size:15px; font-weight:500; color:oklch(0.85 0.01 90); text-decoration:none;" style-hover="color:oklch(0.96 0.01 90);">Games</a>
       <a href="support.html" style="font-size:15px; font-weight:500; color:oklch(0.85 0.01 90); text-decoration:none;" style-hover="color:oklch(0.96 0.01 90);">Support</a>
     </nav>
   </div>
 
-  <div style="display:flex; align-items:center; gap:64px; padding:100px 60px 80px; max-width:1400px; margin:0 auto;">
-    <div style="flex:1; min-width:320px;">
+  <div style="display:flex; flex-wrap:wrap; align-items:center; gap:clamp(40px,5vw,64px); padding:clamp(48px,8vw,100px) clamp(16px,5vw,60px) clamp(56px,6.4vw,80px); max-width:1400px; margin:0 auto;">
+    <div style="flex:1; min-width:min(100%,320px);">
       <div style="font-family:'Space Grotesk',sans-serif; font-size:13px; font-weight:700; letter-spacing:0.12em; color:oklch(0.72 0.17 300); margin-bottom:20px;">INDIE MOBILE GAME STUDIO</div>
-      <h1 style="font-family:'Space Grotesk',sans-serif; font-size:56px; line-height:1.08; font-weight:700; margin:0 0 24px; color:oklch(0.97 0.01 90);">Crafting Immersive Mobile Universes</h1>
+      <h1 style="font-family:'Space Grotesk',sans-serif; font-size:clamp(38px,4.5vw,56px); line-height:1.08; font-weight:700; margin:0 0 24px; color:oklch(0.97 0.01 90);">Crafting Immersive Mobile Universes</h1>
       <p style="font-size:18px; line-height:1.6; color:oklch(0.78 0.02 265); max-width:520px; margin:0 0 36px;">We build premium puzzle and strategy experiences for mobile — polished, replayable, and just a little bit cosmic.</p>
       <div style="display:flex; gap:16px; flex-wrap:wrap;">
         <a href="games.html" style="padding:14px 28px; background:oklch(0.72 0.17 300); color:oklch(0.14 0.02 265); font-weight:700; border-radius:8px; text-decoration:none; font-size:15px;" style-hover="background:oklch(0.78 0.17 300);">Explore Our Games</a>
         <a href="support.html" style="padding:14px 28px; background:transparent; border:1px solid oklch(0.4 0.02 265); color:oklch(0.9 0.01 90); font-weight:600; border-radius:8px; text-decoration:none; font-size:15px;" style-hover="border-color:oklch(0.6 0.02 265);">Get Support</a>
       </div>
     </div>
-    <div style="flex:1; min-width:280px; max-width:300px; margin:0 auto; position:relative; padding:6px; border-radius:38px; background:oklch(0.55 0.01 265); border:1px solid oklch(0.65 0.01 265); box-shadow:0 20px 60px oklch(0.05 0 0 / 0.5);">
+    <div style="flex:1; min-width:min(100%,280px); max-width:300px; margin:0 auto; position:relative; padding:6px; border-radius:38px; background:oklch(0.55 0.01 265); border:1px solid oklch(0.65 0.01 265); box-shadow:0 20px 60px oklch(0.05 0 0 / 0.5);">
       
       <div style="border-radius:30px; overflow:hidden; border:1px solid oklch(0.3 0.02 265);">
         <img src="assets/tmc-2.png" alt="TriMerge Cascade gameplay" style="display:block; width:100%; height:auto;">
@@ -55,13 +55,13 @@
     </div>
   </div>
 
-  <div style="max-width:1400px; margin:0 auto; padding:20px 60px 100px;">
+  <div style="max-width:1400px; margin:0 auto; padding:20px clamp(16px,5vw,60px) 100px;">
     <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:36px; flex-wrap:wrap; gap:16px;">
       <h2 style="font-family:'Space Grotesk',sans-serif; font-size:30px; font-weight:700; margin:0;">Our Latest Game</h2>
       <a href="games.html" style="color:oklch(0.72 0.17 300); font-weight:600; text-decoration:none; font-size:15px;">View all games →</a>
     </div>
-    <div style="display:flex; gap:32px; align-items:center; flex-wrap:wrap; background:oklch(0.19 0.02 265); border:1px solid oklch(0.28 0.02 265); border-left:3px solid oklch(0.78 0.15 200); border-radius:16px; padding:40px; transition:transform 0.25s ease, border-color 0.25s ease;" style-hover="transform:translateY(-4px); border-color:oklch(0.45 0.1 200);">
-      <div style="flex:1; min-width:280px;">
+    <div style="display:flex; gap:32px; align-items:center; flex-wrap:wrap; background:oklch(0.19 0.02 265); border:1px solid oklch(0.28 0.02 265); border-left:3px solid oklch(0.78 0.15 200); border-radius:16px; padding:clamp(20px,4vw,40px); transition:transform 0.25s ease, border-color 0.25s ease;" style-hover="transform:translateY(-4px); border-color:oklch(0.45 0.1 200);">
+      <div style="flex:1; min-width:min(100%,280px);">
         <div style="font-size:13px; font-weight:700; letter-spacing:0.08em; color:oklch(0.78 0.15 200); margin-bottom:16px;">MATH PUZZLE · LIVE NOW</div>
         <h3 style="font-family:'Space Grotesk',sans-serif; font-size:28px; font-weight:700; margin:0 0 16px;">Matchstick Survivor</h3>
         <p style="font-size:16px; line-height:1.6; color:oklch(0.78 0.02 265); margin:0 0 20px; max-width:600px;">Rearrange matchsticks to solve escalating equations before time runs out. A brand-new spin on math puzzles, out now and free to download.</p>
@@ -70,14 +70,14 @@
           <a href="https://play.google.com/store/apps/details?id=com.matchstick.survivor" target="_blank" rel="noopener" style="padding:10px 18px; background:oklch(0.96 0.01 90); color:oklch(0.16 0.02 265); border-radius:8px; font-weight:700; font-size:14px; text-decoration:none;">Google Play</a>
         </div>
       </div>
-      <div style="flex:1; min-width:280px; padding:4px; border-radius:16px; background:oklch(0.55 0.01 265); border:1px solid oklch(0.65 0.01 265);"><div style="border-radius:14px; overflow:hidden;"><img src="assets/matchstick-1.png" alt="Matchstick Survivor gameplay" style="display:block; width:100%; height:auto;"></div></div>
+      <div style="flex:1; min-width:min(100%,280px); padding:4px; border-radius:16px; background:oklch(0.55 0.01 265); border:1px solid oklch(0.65 0.01 265);"><div style="border-radius:14px; overflow:hidden;"><img src="assets/matchstick-1.png" alt="Matchstick Survivor gameplay" style="display:block; width:100%; height:auto;"></div></div>
     </div>
   </div>
 
-  <div style="max-width:1400px; margin:0 auto; padding:0 60px 100px;">
+  <div style="max-width:1400px; margin:0 auto; padding:0 clamp(16px,5vw,60px) 100px;">
     <h2 style="font-family:'Space Grotesk',sans-serif; font-size:30px; font-weight:700; margin:0 0 36px;">Also Available</h2>
-    <div style="display:flex; gap:40px; flex-wrap:wrap; background:oklch(0.19 0.02 265); border:1px solid oklch(0.28 0.02 265); border-radius:16px; padding:40px; transition:transform 0.25s ease, border-color 0.25s ease;" style-hover="transform:translateY(-4px); border-color:oklch(0.45 0.1 300);">
-      <div style="flex:1; min-width:280px; display:flex; flex-direction:column; gap:16px;">
+    <div style="display:flex; gap:40px; flex-wrap:wrap; background:oklch(0.19 0.02 265); border:1px solid oklch(0.28 0.02 265); border-radius:16px; padding:clamp(20px,4vw,40px); transition:transform 0.25s ease, border-color 0.25s ease;" style-hover="transform:translateY(-4px); border-color:oklch(0.45 0.1 300);">
+      <div style="flex:1; min-width:min(100%,280px); display:flex; flex-direction:column; gap:16px;">
         <div style="font-size:13px; font-weight:700; letter-spacing:0.08em; color:oklch(0.72 0.17 300);">PUZZLE STRATEGY · LIVE NOW</div>
         <h3 style="font-family:'Space Grotesk',sans-serif; font-size:28px; font-weight:700; margin:0;">TriMerge Cascade</h3>
         <p style="font-size:16px; line-height:1.6; color:oklch(0.78 0.02 265); margin:0;">Merge tiles, trigger cascading combos, and chase ever-bigger chains across the galaxy. Easy to learn, tough to put down.</p>
@@ -86,19 +86,31 @@
           <a href="https://play.google.com/store/apps/details?id=com.plutosgames.trimerge" target="_blank" rel="noopener" style="padding:10px 18px; background:oklch(0.96 0.01 90); color:oklch(0.16 0.02 265); border-radius:8px; font-weight:700; font-size:14px; text-decoration:none;">Google Play</a>
         </div>
       </div>
-      <div style="flex:1; min-width:280px; display:flex; gap:16px;">
+      <div style="flex:1; min-width:min(100%,280px); display:flex; gap:16px;">
         <div style="flex:1; padding:4px; border-radius:16px; background:oklch(0.55 0.01 265); border:1px solid oklch(0.65 0.01 265);"><div style="border-radius:14px; overflow:hidden;"><img src="assets/tmc-1.png" alt="TriMerge Cascade screen" style="display:block; width:100%; height:100%; object-fit:cover;"></div></div>
         <div style="flex:1; padding:4px; border-radius:16px; background:oklch(0.55 0.01 265); border:1px solid oklch(0.65 0.01 265);"><div style="border-radius:14px; overflow:hidden;"><img src="assets/tmc-4.png" alt="TriMerge Cascade screen" style="display:block; width:100%; height:100%; object-fit:cover;"></div></div>
       </div>
     </div>
   </div>
 
-  <div style="max-width:900px; margin:0 auto; padding:0 60px 100px; text-align:center;">
+  <div style="max-width:1400px; margin:0 auto; padding:0 clamp(16px,5vw,60px) 100px;">
+    <h2 style="font-family:'Space Grotesk',sans-serif; font-size:30px; font-weight:700; margin:0 0 36px;">Coming Soon</h2>
+    <div style="display:flex; gap:32px; align-items:center; flex-wrap:wrap; background:oklch(0.19 0.02 265); border:1px solid oklch(0.28 0.02 265); border-left:3px solid oklch(0.85 0.12 85); border-radius:16px; padding:clamp(20px,4vw,40px);">
+      <div style="flex:1; min-width:min(100%,280px);">
+        <div style="font-size:13px; font-weight:700; letter-spacing:0.08em; color:oklch(0.85 0.12 85); margin-bottom:16px;">TOP SECRET · COMING SOON</div>
+        <h3 style="font-family:'Space Grotesk',sans-serif; font-size:28px; font-weight:700; margin:0 0 16px;">Mystery Game</h3>
+        <p style="font-size:16px; line-height:1.6; color:oklch(0.78 0.02 265); margin:0; max-width:600px;">We're on a roll, and something new is starting to unravel. We can't say what it is yet, but it's on its way.</p>
+      </div>
+      <div style="flex:1; min-width:min(100%,280px); border-radius:14px; overflow:hidden; border:1px solid oklch(0.35 0.05 300);"><img src="assets/mystery-game.svg" alt="Mystery game teaser: a shadowy paper roll unfurling in space, marked with a glowing question mark" style="display:block; width:100%; height:auto;"></div>
+    </div>
+  </div>
+
+  <div style="max-width:900px; margin:0 auto; padding:0 clamp(16px,5vw,60px) 100px; text-align:center;">
     <h2 style="font-family:'Space Grotesk',sans-serif; font-size:26px; font-weight:700; margin:0 0 16px;">About Pluto's Games</h2>
     <p style="font-size:16px; line-height:1.7; color:oklch(0.78 0.02 265); margin:0;">We're an indie studio dedicated to high-quality mobile games across diverse genres. Whether it's a puzzle or something stranger, every Pluto title carries our signature premium feel and cosmic polish.</p>
   </div>
 
-  <footer style="border-top:1px solid oklch(0.28 0.02 265); background:oklch(0.14 0.02 265); padding:56px 60px 32px;">
+  <footer style="border-top:1px solid oklch(0.28 0.02 265); background:oklch(0.14 0.02 265); padding:56px clamp(16px,5vw,60px) 32px;">
     <div style="max-width:1400px; margin:0 auto; display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; margin-bottom:32px;">
       <div>
         <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;"><img src="assets/logo.png" alt="Pluto's Games logo" style="width:36px; height:36px; border-radius:50%; display:block;"><span style="font-family:'Space Grotesk',sans-serif; font-size:18px; font-weight:700;">PLUTO'S <span style="color:oklch(0.72 0.17 300);">GAMES</span></span></div>
